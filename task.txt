@@ -1,0 +1,22 @@
+REST API -json
+
+get /users ----list all users 
+
+get /users/1 ----get user with id 1
+get /users/2 ----get user with id 2
+
+dynamic path parameters
+get /api/users/:id
+
+:id means-> variable | dynamic 
+
+
+post /users ----create user 
+
+patch /users/1 ---edit user id 1
+
+delete /users/i  ---delete user id 1
+
+
+
+
